@@ -3,8 +3,12 @@
  */
 
 body {
-    margin-top: 5%;
-    margin-left: 50%;
+    margin: 0;
+    display: flex;
+    justify-content: center;   /* 水平置中 */
+    align-items: center;       /* 垂直置中 */
+    height: 100vh;             /* 讓 body 滿版 */
+    flex-direction: column;    /* 元素由上到下排列 */
     -webkit-touch-callout: none; /* iOS Safari */
     -webkit-user-select: none;   /* Chrome/Safari/Opera */
     -khtml-user-select: none;    /* Konqueror */
@@ -15,8 +19,11 @@ body {
 
 div.controls {
     font: 14px sans-serif;
-    margin-bottom: 26px;
-    float: left;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;   /* 置中 */
+    float: none;          /* 取消浮動 */
+    width: 100%;          /* 讓按鈕自動撐開 */
 }
 
 /*
